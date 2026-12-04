@@ -1,0 +1,22 @@
+# Setul de date, arhive și imagini de test
+dataset/
+preview_images/
+*.zip
+*.jpeg
+*.jpg
+*.png
+*.webp
+
+# CSV-uri generate local (conțin căi absolute D:\...)
+router_train.csv
+router_val.csv
+
+# Medii virtuale și cache Python
+.venv/
+.venv-1/
+.venv*/
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
