@@ -77,11 +77,11 @@ IMAGE_PATHS = [
     r"D:\FACULTATE\Code_Quest\exemple\img1.jpeg",
     r"D:\FACULTATE\Code_Quest\exemple\img2.jpeg",
     r"D:\FACULTATE\Code_Quest\exemple\img3.jpeg",
-    r"D:\FACULTATE\Code_Quest\exemple\img4.png",
-    r"D:\FACULTATE\Code_Quest\exemple\img5.png",
-    r"D:\FACULTATE\Code_Quest\exemple\img6.png",
-    r"D:\FACULTATE\Code_Quest\exemple\img7.png",
-    r"D:\FACULTATE\Code_Quest\exemple\img8.png",
+    r"D:\FACULTATE\Code_Quest\exemple\img4.jpeg",
+    # r"D:\FACULTATE\Code_Quest\exemple\img5.png",
+    # r"D:\FACULTATE\Code_Quest\exemple\img6.png",
+    # r"D:\FACULTATE\Code_Quest\exemple\img7.png",
+    # r"D:\FACULTATE\Code_Quest\exemple\img8.png",
 ]
 
 class ResizeWithPad:
@@ -110,7 +110,7 @@ def run_inference(image_paths):
         num_classes=num_classes
     )
     # 2. Încărcăm noul model antrenat pe toate clasele
-    model.load_state_dict(torch.load("router_easy_labels.pth", map_location=device, weights_only=True))
+    model.load_state_dict(torch.load("router_easy3.pth", map_location=device, weights_only=True))
     model.to(device).eval()
 
     # 3. Aceeași preprocesare ca la antrenare (ResizeWithPad + alb 255, 255, 255)
